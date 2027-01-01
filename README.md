@@ -1,5 +1,7 @@
 # autonomous-quadcopter
 
+[![CI](https://github.com/mueezahmed455/autonomous-quadcopter/actions/workflows/ci.yml/badge.svg)](https://github.com/mueezahmed455/autonomous-quadcopter/actions/workflows/ci.yml)
+
 High-level Python autonomy and mission-planning package using only the Python 3.10+ standard library.
 
 ## Scope
